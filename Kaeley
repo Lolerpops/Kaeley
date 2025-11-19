@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #ffeaf5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            color: #333;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-top: 40px;
+            color: #ff9acb;
+        }
+        p {
+            width: 80%;
+            max-width: 600px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 4rem;
+            animation: float 2s infinite ease-in-out;
+            margin-top: 20px;
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+        .button {
+            margin-top: 25px;
+            padding: 12px 22px;
+            background: #ff6fa8;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        .button:hover {
+            background: #ff4c92;
+        }
+        #hiddenMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.3rem;
+            color: #ff4c92;
+        }
+        img {
+            width: 260px;
+            height: auto;
+            border-radius: 20px;
+            margin-top: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+            .characters img {
+            width: 180px;
+            border-radius: 20px;
+            margin: 15px;
+            box-shadow: 0 4px 12px rgba(255,182,193,0.4);
+            border: 2px solid #ffd3e6;
+        }
+        body {
+            background: #ffeaf5;
+        }
+</style>
+</head>
+<body>
+
+    <h1>Happy 20th Birthday Kaeley 🎀</h1>
+    <div class="heart">💗</div>
+
+    <p>
+        I made this little website just for you. You mean so much to me, and I'm really lucky to have you in my life.
+        I hope this makes you smile today.
+    </p>
+
+    <div class="characters">
+        <!-- Madoka & Homura -->
+        <img src="https://static.wikia.nocookie.net/puella-magi-madoka-magica/images/0/00/Madoka_Profile.png" alt="Madoka" />
+        <img src="https://static.wikia.nocookie.net/puella-magi-madoka-magica/images/8/8c/Homura_Profile.png" alt="Homura" />
+        <!-- Sanrio Characters -->
+        <img src="https://static.wikia.nocookie.net/sanrio/images/6/6e/My_Melody.png" alt="My Melody" />
+        <img src="https://static.wikia.nocookie.net/sanrio/images/5/5e/Hello_Kitty.png" alt="Hello Kitty" />
+    </div>
+
+    <button class="button" onclick="showMessage()">Click for a surprise</button>
+
+    <div id="hiddenMessage">I love you more than words can say. 💞</div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("hiddenMessage").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
